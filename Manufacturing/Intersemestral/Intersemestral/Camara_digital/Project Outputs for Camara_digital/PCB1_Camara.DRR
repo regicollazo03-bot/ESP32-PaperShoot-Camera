@@ -1,0 +1,25 @@
+----------------------------------------------------------------------------------------------------------------------------------
+NCDrill File Report For: PCB1_Camara.PcbDoc   02/12/2026  12:34:45 a. m.
+----------------------------------------------------------------------------------------------------------------------------------
+
+Layer Pair : Top Layer to Bottom Layer
+ASCII Plated RoundHoles File : PCB1_Camara-RoundHoles-Plated.TXT
+ASCII Non-Plated RoundHoles File : PCB1_Camara-RoundHoles-NonPlated.TXT
+ASCII Plated SlotHoles File : PCB1_Camara-SlotHoles-Plated.TXT
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      12mil (0.3mm)                                             Round             86        PTH        21.16inch (537.39mm)
+T2      16mil (0.4mm)                                             Round             3         PTH        1.37inch (34.89mm)
+T3      22mil (0.559mm)                                           Round             8         PTH        1.43inch (36.31mm)
+T4      24mil (0.6mm)                                             Slot              4         PTH        1.50inch (38.14mm)
+T5      32mil (0.8mm)                                             Round             1         PTH        0.00inch (0.00mm)
+T6      32mil (0.8mm)                                             Slot              2         PTH        0.98inch (24.83mm)
+T7      39mil (1mm)                                               Round             5         PTH        3.67inch (93.24mm)
+T8      41mil (1.05mm)                                            Round             3         PTH        3.20inch (81.33mm)
+T9      70mil (1.78mm)                                            Round             2         PTH        0.24inch (6.00mm)
+T10     26mil (0.65mm)                                            Round             2         NPTH       0.23inch (5.78mm)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              116
+
+Total Processing Time (hh:mm:ss) : 00:00:00

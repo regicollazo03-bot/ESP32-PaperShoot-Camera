@@ -1,0 +1,65 @@
+Altium Designer Pick and Place Locations
+C:\Users\regic\Documents\Universidad\9\Regional\Intersemestral\Camara_digital\Project Outputs for Camara_digital\Pick Place for PCB1_Camara.txt
+
+========================================================================================================================
+File Design Information:
+
+Date:       23/11/26
+Time:       11:57
+Revision:   f1e9f752866bcba01ceebbbbbcdf606d8290a926
+Variant:    No variations
+Units used: mm
+
+Designator Comment                Layer    Footprint                 Center-X(mm) Center-Y(mm) Rotation 
+U5         USBLC6-2SC6Y           TopLayer SOT23-6L_STM              93.0000      12.6376      90       
+J4         1-1969694-2            TopLayer FP-1-1969694-2-MFG        -3.0350      38.9950      270      
+U4         TLV75801PDBVR          TopLayer FP-DBV0005A-IPC_C         93.0505      64.0000      0        
+U3         MIC5504-2.8YM5-TR      TopLayer FP-SOT23-5LD-PL-1-IPC_C   67.9500      62.9247      90       
+U2         TPS63001DRCR           TopLayer VREG_V62/16624-01YE       22.0000      19.0000      180      
+SW3        TR1-01                 TopLayer SPST_TR1_NDC              74.5400      35.5400      90       
+SW2        TR1-01                 TopLayer SPST_TR1_NDC              74.6778      24.6288      90       
+SW1        SLW-121586-5A-D        TopLayer SW_SLW-121586-5A-D        11.0000      5.0000       0        
+R26        RC0402FR-0710KL        TopLayer RESC1005X40N              67.2496      32.1922      0        
+R24        RN73C1J7K5BTDF         TopLayer RESC1508X55N              96.0000      61.0000      0        
+R23        RC0402FR-0710KL        TopLayer RESC1005X40N              98.0000      63.5450      90       
+R22        RC0402FR-0733RL        TopLayer RESC1005X40X25LL05T10     72.2060      57.1754      270      
+R21        RC0402FR-0733RL        TopLayer RESC1005X40X25LL05T10     52.3093      22.5684      0        
+R20        RC0402FR-0710KL        TopLayer RESC1005X40N              92.0000      29.4550      270      
+R19        RC0402FR-0710KL        TopLayer RESC1005X40N              87.0000      38.0000      180      
+R18        RC0402FR-0710KL        TopLayer RESC1005X40N              89.5104      36.3337      90       
+R17        RC0402FR-0710KL        TopLayer RESC1005X40N              92.0000      37.2555      90       
+R16        RC0402FR-0710KL        TopLayer RESC1005X40N              92.0000      40.5450      90       
+R15        CRG0603J100R           TopLayer RESC1608X55N              32.0000      10.0000      0        
+R14        CRGP2010F22R           TopLayer FP-CRGP2010-IPC_C         73.0000      13.0000      270      
+R13        CRGP2010F22R           TopLayer FP-CRGP2010-IPC_C         78.0000      13.2270      270      
+R12        RC0805JR-075K1L        TopLayer RESC2013X60X35ML10T20     97.8970      17.7609      90       
+R11        RC0805JR-075K1L        TopLayer RESC2013X60X35ML10T20     97.4677      13.1724      90       
+R10        RC0402FR-0710KL        TopLayer RESC1005X40N              92.4000      34.9625      180      
+R7         RC0402FR-07330RL       TopLayer RESC1005X40X25LL05T10     94.0000      18.9999      0        
+R6         CRGP2010F4K7           TopLayer FP-CRGP2010-IPC_C         78.0000      61.0000      0        
+R5         CRGP2010F4K7           TopLayer FP-CRGP2010-IPC_C         78.0000      55.0000      180      
+R4         RC0402FR-0710KL        TopLayer RESC1005X40N              73.0000      62.5450      90       
+R3         RC0402FR-0710KL        TopLayer RESC1005X40N              70.8686      60.4250      90       
+R2         RC0402FR-0710KL        TopLayer RESC1005X40N              68.0000      23.4550      90       
+R1         RC0402FR-0710KL        TopLayer RESC1005X40N              59.6001      51.0750      270      
+P1         ESP32-S3-WROOM-1U-N8R8 TopLayer ESP32S3WROOM1UN8R8        50.1243      36.4684      270      
+L1         SRN4018-2R2M           TopLayer IND_BOURNS_SRN4018        28.0000      19.0000      270      
+J3         USB4105-GF-A-060       TopLayer GCT_USB4105-GF-A-060      103.3775     15.2500      90       
+J2         1040310811             TopLayer 104031-0811_MOL           99.8910      38.0075      270      
+J1         F32R-1A7H1-11024       TopLayer AMPHENOL_F32R-1A7H1-11024 49.2500      64.4750      180      
+D3         151031VS06000          TopLayer WL-TMRC_D3.95H5.3         95.2700      24.0000      0        
+D2         1N5819G                TopLayer ONSC-AXIAL_LEAD-2-59-10_P 74.0000      3.9999       0        
+D1         1N5819G                TopLayer ONSC-AXIAL_LEAD-2-59-10_P 13.0000      28.0000      90       
+C20        C0603C104K5RACTU       TopLayer FP-C0603C-CF-MFG          28.0000      11.6000      270      
+C19        C0603C104K5RACTU       TopLayer FP-C0603C-CF-MFG          84.0000      29.0000      270      
+C18        CL21B106KOQNNNE        TopLayer FP-CL21B106KOQNNNE-MFG    88.0000      29.8000      90       
+C12        C0603C105K4RACTU       TopLayer CAPC1608X90X35LL15T15     88.0000      65.6500      90       
+C11        C0603C105K4RACTU       TopLayer CAPC1608X90X35LL15T15     89.0000      61.6500      90       
+C10        C0603C105K4RACTU       TopLayer CAPC1608X90X35LL15T15     61.6843      49.5684      90       
+C8         C0603C105K4RACTU       TopLayer CAPC1608X90X35LL15T15     67.0000      57.0000      180      
+C7         C0603C105K4RACTU       TopLayer CAPC1608X90X35LL15T15     56.6000      51.0750      180      
+C6         C0603C104K5RACTU       TopLayer FP-C0603C-CF-MFG          57.0843      48.5684      0        
+C5         CL21A226KOQNNNG        TopLayer FP-CL21-IPC_A             51.6843      50.5683      0        
+C3         CL21B106KOQNNNE        TopLayer FP-CL21B106KOQNNNE-MFG    24.0000      14.0000      180      
+C2         CL21B106KOQNNNE        TopLayer FP-CL21B106KOQNNNE-MFG    20.2000      14.0000      180      
+C1         CL21B106KOQNNNE        TopLayer FP-CL21B106KOQNNNE-MFG    18.0000      23.0000      0        

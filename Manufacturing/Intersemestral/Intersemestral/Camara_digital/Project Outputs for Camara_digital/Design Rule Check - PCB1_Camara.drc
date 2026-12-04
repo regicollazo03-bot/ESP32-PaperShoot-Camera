@@ -1,0 +1,93 @@
+Protel Design System Design Rule Check
+PCB File : C:\Users\regic\Documents\GitHub\ESP32-PaperShoot-Camera\Manufacturing\Intersemestral\Intersemestral\Camara_digital\PCB1_Camara.PcbDoc
+Date     : 02/12/2026
+Time     : 12:30:25 a. m.
+
+Processing Rule : Clearance Constraint (Gap=0.127mm) (All),(All)
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=0.1mm) (IsPad And InComponent('L1')),(IsRegion)
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=0.12mm) (InDifferentialPair('USB_D') And IsTrack),(InDifferentialPair('USB_D') And IsTrack)
+Rule Violations :0
+
+Processing Rule : Short-Circuit Constraint (Allowed=No) (All),(All)
+   Violation between Short-Circuit Constraint: Between Pad P1-6(52.654mm,45.218mm) on Top Layer And Track (52.654mm,45.218mm)(52.952mm,45.516mm) on Top Layer Location : [X = 87.803mm][Y = 100.367mm]
+Rule Violations :1
+
+Processing Rule : Un-Routed Net Constraint ( (All) )
+Rule Violations :0
+
+Processing Rule : Modified Polygon (Allow modified: No), (Allow shelved: No)
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=0.2mm) (Max=0.35mm) (Preferred=0.25mm) (InNetClass('CONTROL'))
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=0.2mm) (Max=0.25mm) (Preferred=0.2mm) (InNetClass('USB_DATA'))
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=0.2mm) (Max=0.8mm) (Preferred=0.25mm) (All)
+   Violation between Width Constraint: Track (24mm,25mm)(26mm,27mm) on Top Layer Actual Width = 1mm, Target Width = 0.8mm
+Rule Violations :1
+
+Processing Rule : Width Constraint (Min=0.2mm) (Max=0.35mm) (Preferred=0.25mm) (InNetClass('HIGH_SPEED'))
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=0.25mm) (Max=1.2mm) (Preferred=0.8mm) (InNetClass('POWER'))
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=0.2mm) (Max=0.35mm) (Preferred=0.25mm) (InNetClass('CAMERA_DATA'))
+Rule Violations :0
+
+Processing Rule : Routing Topology Rule(Topology=Shortest) (All)
+Rule Violations :0
+
+Processing Rule : Power Plane Connect Rule(Relief Connect )(Expansion=0.508mm) (Conductor Width=0.254mm) (Air Gap=0.254mm) (Entries=4) (All)
+Rule Violations :0
+
+Processing Rule : Hole Size Constraint (Min=0.3mm) (Max=3.5mm) (All)
+Rule Violations :0
+
+Processing Rule : Hole To Hole Clearance (Gap=0.254mm) (All),(All)
+Rule Violations :0
+
+Processing Rule : Minimum Solder Mask Sliver (Gap=0.1mm) (All),(All)
+   Violation between Minimum Solder Mask Sliver Constraint: (0.09997mm (3.936mil) < 0.1mm (3.937mil)) Between Pad J1-10(50.5mm,64mm) on Top Layer And Pad J1-11(50mm,64mm) on Top Layer [Top Solder] Mask Sliver [0.1mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.09997mm (3.936mil) < 0.1mm (3.937mil)) Between Pad J1-12(49.5mm,64mm) on Top Layer And Pad J1-13(49mm,64mm) on Top Layer [Top Solder] Mask Sliver [0.1mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.09997mm (3.936mil) < 0.1mm (3.937mil)) Between Pad J1-15(48mm,64mm) on Top Layer And Pad J1-16(47.5mm,64mm) on Top Layer [Top Solder] Mask Sliver [0.1mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.09997mm (3.936mil) < 0.1mm (3.937mil)) Between Pad J1-17(47mm,64mm) on Top Layer And Pad J1-18(46.5mm,64mm) on Top Layer [Top Solder] Mask Sliver [0.1mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.09997mm (3.936mil) < 0.1mm (3.937mil)) Between Pad J1-19(46mm,64mm) on Top Layer And Pad J1-20(45.5mm,64mm) on Top Layer [Top Solder] Mask Sliver [0.1mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.09997mm (3.936mil) < 0.1mm (3.937mil)) Between Pad J1-2(54.5mm,64mm) on Top Layer And Pad J1-3(54mm,64mm) on Top Layer [Top Solder] Mask Sliver [0.1mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.09997mm (3.936mil) < 0.1mm (3.937mil)) Between Pad J1-21(45mm,64mm) on Top Layer And Pad J1-22(44.5mm,64mm) on Top Layer [Top Solder] Mask Sliver [0.1mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.09997mm (3.936mil) < 0.1mm (3.937mil)) Between Pad J1-23(44mm,64mm) on Top Layer And Pad J1-24(43.5mm,64mm) on Top Layer [Top Solder] Mask Sliver [0.1mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.09997mm (3.936mil) < 0.1mm (3.937mil)) Between Pad J1-4(53.5mm,64mm) on Top Layer And Pad J1-5(53mm,64mm) on Top Layer [Top Solder] Mask Sliver [0.1mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.09997mm (3.936mil) < 0.1mm (3.937mil)) Between Pad J1-6(52.5mm,64mm) on Top Layer And Pad J1-7(52mm,64mm) on Top Layer [Top Solder] Mask Sliver [0.1mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.09997mm (3.936mil) < 0.1mm (3.937mil)) Between Pad J1-8(51.5mm,64mm) on Top Layer And Pad J1-9(51mm,64mm) on Top Layer [Top Solder] Mask Sliver [0.1mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.09997mm (3.936mil) < 0.1mm (3.937mil)) Between Pad J3-A5(101mm,14mm) on Top Layer And Pad J3-B7(101mm,14.5mm) on Top Layer [Top Solder] Mask Sliver [0.1mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.09997mm (3.936mil) < 0.1mm (3.937mil)) Between Pad J3-A6(101mm,15mm) on Top Layer And Pad J3-A7(101mm,15.5mm) on Top Layer [Top Solder] Mask Sliver [0.1mm]
+   Violation between Minimum Solder Mask Sliver Constraint: (0.09997mm (3.936mil) < 0.1mm (3.937mil)) Between Pad J3-A8(101mm,16.5mm) on Top Layer And Pad J3-B6(101mm,16mm) on Top Layer [Top Solder] Mask Sliver [0.1mm]
+Rule Violations :14
+
+Processing Rule : Silk To Solder Mask (Clearance=0.15mm) (IsPad),(All)
+Rule Violations :0
+
+Processing Rule : Silk to Silk (Clearance=0.15mm) (All),(All)
+Rule Violations :0
+
+Processing Rule : Net Antennae (Tolerance=0mm) (All)
+Rule Violations :0
+
+Processing Rule : Board Clearance Constraint (Gap=0mm) (All)
+   Violation between Board Outline Clearance(Outline Edge): (Collision < 0.3mm) Between Board Edge And Track (-15.95mm,29.63mm)(0.48mm,29.63mm) on Top Overlay 
+   Violation between Board Outline Clearance(Outline Edge): (Collision < 0.3mm) Between Board Edge And Track (-15.95mm,48.36mm)(0.48mm,48.36mm) on Top Overlay 
+Rule Violations :2
+
+Processing Rule : Height Constraint (Min=0mm) (Max=25.4mm) (Prefered=12.7mm) (All)
+Rule Violations :0
+
+
+Violations Detected : 18
+Waived Violations : 0
+Time Elapsed        : 00:00:01
