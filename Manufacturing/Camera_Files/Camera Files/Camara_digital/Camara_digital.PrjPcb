@@ -53,7 +53,7 @@ PrefsRevisionGUID=
 ReleaseTarget=3
 
 [Document1]
-DocumentPath=..\..\CamaraDigital.SchDot
+DocumentPath=CamaraDigital.SchDot
 AnnotationEnabled=1
 AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
